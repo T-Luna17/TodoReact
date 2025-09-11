@@ -1,0 +1,208 @@
+/* ----------- GLOBAL ----------- */
+body {
+  font-family: Arial, sans-serif;
+  font-style: italic;
+  background-color: #1a1a2e;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+/* ----------- CONTENEDOR PRINCIPAL ----------- */
+.contenedor {
+  width: 620px;
+  margin: 20px auto;
+  background-color: #1e1e36;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+
+}
+
+/* ----------- NAVBAR ----------- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  /* Fondo con colores vivos y bien definidos */
+  background: linear-gradient(270deg, #ff00ff, #7d2ae8, #00ffff, #ff5ec4);
+  background-size: 800% 800%;
+
+  /* Animación más rápida */
+  animation: backgroundMove 5s linear infinite;
+
+  padding: 12px 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.header span {
+  font-size: 0.9rem;
+  padding: 4px 10px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+}
+
+/* ----------- INPUT ----------- */
+input {
+  width: 60%;
+  padding: 10px;
+  margin: 5px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  background-color: #2a2a40;
+  color: white;
+}
+
+input:focus {
+  border: 1px solid #7d2ae8;
+}
+
+/* ----------- BOTONES ----------- */
+button {
+  padding: 8px 14px;
+  margin: 5px;
+  border-radius: 6px;
+  border: none;
+  background-color: #7d2ae8;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+button:hover {
+  background-color: #5a1db6;
+}
+
+/* Botón eliminar */
+.btn-eliminar {
+  background-color: #ef4444;
+}
+
+.btn-eliminar:hover {
+  background-color: #cc3333;
+}
+
+/* ----------- TAREAS ----------- */
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2a2a40;
+  padding: 8px;
+  margin: 6px 0;
+  border-radius: 6px;
+}
+
+/* Texto de tarea completada */
+.completada {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* Fecha */
+.todo-item .fecha {
+  font-size: 12px;
+  color: #bbb;
+  margin-left: 10px;
+}
+
+/* Estilo general del <select> */
+select {
+  padding: 8px 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-weight: bold;
+  color: white;
+  background-color: #2a2a40;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* Efecto al pasar el cursor */
+select:hover {
+  background-color: #383857;
+}
+
+/* Efecto al enfocar */
+select:focus {
+  border: 2px solid #7d2ae8;
+}
+
+/* Opciones internas */
+option {
+  font-weight: bold;
+  padding: 10px;
+  background-color: #1a1a2e;
+  color: white;
+}
+
+/* Colores personalizados según prioridad */
+option[value="baja"] {
+  background-color: #4ade80; /* verde */
+  color: #111;
+}
+
+option[value="media"] {
+  background-color: #facc15; /* amarillo */
+  color: #111;
+}
+
+option[value="alta"] {
+  background-color: #ef4444; /* rojo */
+  color: white;
+}
+
+.btn-editar, .btn-guardar {
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  margin-left: 6px;
+}
+
+.btn-editar {
+  color: #22d3ee; /* celeste */
+}
+
+.btn-guardar {
+  color: #4ade80; /* verde */
+}
+
+.input-editar {
+  padding: 5px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  background: #1f1f33;
+  color: white;
+  box-shadow: 0 0 6px #7d2ae8;
+}
+.con-checkbox{
+  position: relative;
+  right: -20px;
+}
+/* ----------- ANIMACIONES ----------- */
+
+@keyframes backgroundMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+

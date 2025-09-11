@@ -1,0 +1,70 @@
+/* ----------- FORMULARIOS ----------- */
+.form-container {
+  width: 400px;
+  margin: 30px auto;
+  background-color: #1e1e36;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.form-container h2 {
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+  color: #ff5ec4; /* título llamativo */
+}
+
+.form-container label {
+  font-size: 0.9rem;
+  color: #ddd;
+  display: block;
+  margin: 8px 0 4px;
+  text-align: left;
+}
+
+/* inputs ya heredan del estilo global */
+.form-container input {
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  background-color: #2a2a40;
+  color: white;
+}
+
+.form-container input:focus {
+  border: 1px solid #7d2ae8;
+}
+
+/* Botones reutilizan el estilo global */
+.form-container button {
+  width: 95%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  background-color: #7d2ae8;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: background-color 0.2s ease;
+}
+
+.form-container button:hover {
+  background-color: #5a1db6;
+}
+
+/* Mensajes de validación */
+.mensaje {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.mensaje:empty {
+  display: none;
+}

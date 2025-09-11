@@ -1,0 +1,28 @@
+{
+  "tasks": [
+    {
+      "id": "68f4",
+      "texto": "2",
+      "prioridad": "media",
+      "fecha": "11/9/2025",
+      "completada": false,
+      "userId": "e662"
+    },
+    {
+      "id": "4b8d",
+      "texto": "1",
+      "prioridad": "media",
+      "fecha": "11/9/2025",
+      "completada": false,
+      "userId": "e662"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "e662",
+      "nombre": "Pepe",
+      "email": "pepe@gmail.com",
+      "password": "pepe"
+    }
+  ]
+}
