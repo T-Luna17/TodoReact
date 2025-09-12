@@ -1,0 +1,144 @@
+/* ----------- GLOBAL ----------- */
+body {
+  font-family: Arial, sans-serif;
+  font-style: italic;
+  background-color: #1a1a2e;
+  color: white;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* ----------- CONTENEDOR PRINCIPAL ----------- */
+.contenedor {
+  width: 620px;
+  margin: 20px auto;
+  background-color: #1e1e36;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+/* ----------- NAVBAR ----------- */
+.header {
+  display: flex;
+  justify-content: center; /* centrado solo el título */
+  align-items: center;
+  background: linear-gradient(270deg, #ff00ff, #7d2ae8, #00ffff, #ff5ec4);
+  background-size: 800% 800%;
+  animation: backgroundMove 5s linear infinite;
+  padding: 5px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: white;
+  text-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+/* ----------- ANIMACIÓN NAVBAR ----------- */
+@keyframes backgroundMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ----------- HERO ----------- */
+.hero {
+  text-align: center;
+  padding: 30px 20px; /* más espacio arriba y abajo */
+  background: linear-gradient(180deg, #1a1a2e, #1e1e36);
+  border-radius: 10px;
+  margin-bottom: 20px; /* separación con features */
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #00ffff;
+  text-shadow: 0 0 8px rgba(0, 255, 255, 0.5);
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #ddd;
+  margin-bottom: 25px;
+}
+
+.hero button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #7d2ae8;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background: #5a1db6;
+}
+
+
+/* ----------- FEATURES ----------- */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin: 0 auto 80px auto; /* espacio extra entre hero y footer */
+  padding: 0 20px;
+  max-width: 1000px;
+}
+
+.feature {
+  background: #2a2a40;
+  padding: 30px 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(125, 42, 232, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.feature:hover {
+  transform: translateY(-5px);
+}
+
+.feature h3 {
+  color: #ff5ec4;
+  margin-bottom: 15px;
+}
+
+.feature p {
+  color: #bbb;
+  font-size: 0.95rem;
+}
+
+
+/* ----------- FOOTER ----------- */
+.footer {
+  text-align: center;
+  padding: 20px 20px;
+  background: #1e1e36;
+  border-top: 2px solid rgba(255, 255, 255, 0.1);
+  margin-top: 60px;
+}
+
+.footer p {
+  margin: 8px 0;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+.footer a {
+  color: #00ffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
